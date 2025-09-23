@@ -17,7 +17,7 @@ public class Carro {
         this.cor = " ";
         this.qtdRodas = 0;
         this.velocMax = 0;
-        this.motor = getMotor();
+        this.motor = new Motor();
     }
 
     public Carro(String placa, String marca, String modelo, String cor, int qtdRodas, float velocMax, Motor motor) {
