@@ -125,7 +125,7 @@ public class Teste {
 
         for (int i = 0; i < carros.size(); i++) {
             System.out.println("*-------------------------*");
-            System.out.println("Carro: 0" + (i+1));
+            System.out.println("| Carro: 0" + (i+1));
             System.out.println("| Marca: " + carros.get(i).getMarca());
             System.out.println("| Cor: " + carros.get(i).getCor());
             System.out.println("| Modelo: " + carros.get(i).getModelo());
